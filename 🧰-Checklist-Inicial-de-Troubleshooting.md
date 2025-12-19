@@ -1,4 +1,3 @@
-# 🧰 Checklist Inicial de Troubleshooting
 
 ## 🎯 Objetivo
 Este checklist deve ser usado nos **primeiros minutos de um incidente**, para coletar informações essenciais, reduzir o tempo de diagnóstico (**MTTR**) e evitar retrabalho.
