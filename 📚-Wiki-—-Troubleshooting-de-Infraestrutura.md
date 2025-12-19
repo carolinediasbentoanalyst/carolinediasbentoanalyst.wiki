@@ -1,5 +1,3 @@
-# 📚 Wiki — Troubleshooting de Infraestrutura
-
 Bem-vindo(a) à **Wiki de Troubleshooting de Infraestrutura** 👋  
 Este espaço foi criado para centralizar **documentações práticas**, **checklists**, **playbooks** e **guias técnicos** baseados em **cenários reais de ambientes de produção**.
 
