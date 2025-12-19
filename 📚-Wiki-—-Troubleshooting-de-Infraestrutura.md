@@ -36,7 +36,7 @@ Guias rápidos para incidentes recorrentes em ambientes de infraestrutura:
 ## 🧰 Checklists de Troubleshooting
 Checklists para usar **durante incidentes** ou **em análises preventivas**:
 
-- ✅ Checklist inicial de troubleshooting
+- ✅ [Checklist inicial de troubleshooting](../wiki/🧰-Checklist-Inicial-de-Troubleshooting)
 - ✅ Checklist de rede (camada 1 a 4)
 - ✅ Checklist de servidores Linux
 - ✅ Checklist de Windows Server
