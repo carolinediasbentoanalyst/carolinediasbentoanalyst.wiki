@@ -1,4 +1,4 @@
-
+# 🔥 Incidente — Servidor fora do ar (Host Down)
 ## ✅ Objetivo
 Este runbook guia o diagnóstico e a resolução de incidentes em que um **servidor fica indisponível** (sem ping, sem SSH/RDP, serviço crítico inacessível).
 
