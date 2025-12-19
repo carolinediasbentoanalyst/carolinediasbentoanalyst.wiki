@@ -20,7 +20,7 @@ Este espaço foi criado para centralizar **documentações práticas**, **checkl
 ## 🚨 Incidentes Comuns
 Guias rápidos para incidentes recorrentes em ambientes de infraestrutura:
 
-- 🔥 [Servidor fora do ar](../../wiki/hostdown#-incidente--servidor-fora-do-ar-host-down)
+- 🔥 [Servidor fora do ar](../wiki/hostdown#-incidente--servidor-fora-do-ar-host-down)
 - 🌐 **Sem acesso à rede / Internet**
 - 🐢 **Lentidão em aplicações**
 - 📉 **Alta latência ou perda de pacotes**
