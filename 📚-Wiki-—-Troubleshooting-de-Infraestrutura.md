@@ -20,7 +20,7 @@ Este espaço foi criado para centralizar **documentações práticas**, **checkl
 ## 🚨 Incidentes Comuns
 Guias rápidos para incidentes recorrentes em ambientes de infraestrutura:
 
-- 🔥 [Servidor fora do ar](../../wiki/Servidor‐fora‐do‐ar)
+- 🔥 [Servidor fora do ar](../../wiki/Servidor%E2%80%90fora%E2%80%90do%E2%80%90ar)
 - 🌐 **Sem acesso à rede / Internet**
 - 🐢 **Lentidão em aplicações**
 - 📉 **Alta latência ou perda de pacotes**
