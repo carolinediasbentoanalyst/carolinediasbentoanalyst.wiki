@@ -24,7 +24,7 @@ Guias rápidos para incidentes recorrentes em ambientes de infraestrutura:
 - 🌐 **Sem acesso à rede / Internet**
 - 🐢 **Lentidão em aplicações**
 - 📉 **Alta latência ou perda de pacotes**
-- ❌ **Falha de DNS**
+- ❌ [Falha de DNS](../wiki/Falha-de-DNS)
 - 🔒 **Problemas de firewall / bloqueios**
 - 🧠 **Consumo elevado de CPU, memória ou disco**
 - 📦 **Serviço não inicia (systemd / Windows Service)**
