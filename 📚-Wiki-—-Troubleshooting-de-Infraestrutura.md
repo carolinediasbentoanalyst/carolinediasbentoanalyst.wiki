@@ -39,7 +39,7 @@ Checklists para usar **durante incidentes** ou **em análises preventivas**:
 - ✅ [Checklist inicial de troubleshooting](../wiki/🧰-Checklist-Inicial-de-Troubleshooting)
 - ✅ [Checklist de rede (camada 1 a 4)](../wiki/🧰-Checklist-de-Rede-—-Camadas-L1-a-L4)
 - ✅ [Checklist de servidores Linux](../wiki/🧰-Checklist-Linux-—-Troubleshooting-(Debian-Ubuntu-•-RHEL-Fedora))
-- ✅ Checklist de Windows Server
+- ✅ [Checklist de Windows Server](🧰-Checklist-de-Windows-Server-‐-Troubleshooting-de-Rede)
 - ✅ Checklist de monitoramento (Zabbix / Grafana)
 - ✅ Checklist pós-incidente (post-mortem)
 
